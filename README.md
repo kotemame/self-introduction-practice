@@ -12,8 +12,8 @@ COACHTECH 教材 Tutorial 5-1「HTMLの基礎 ハンズオン演習」で作成�
 
 ## 学んだこと
 
-- HTMLの基本構造（<!DOCTYPE html>、<html>、<head>、<body>）の正しい書き方
-- 見出し<h1>,<h2> 段落<p> リスト<ul>,<ol>,<li>の使い方
+- HTMLの基本構造（`<!DOCTYPE html>`、`<html>`、`<head>`、`<body>`）の正しい書き方
+- 見出し`<h1>`,`<h2>` 段落`<p>` リスト`<ul>`,`<ol>`,`<li>`の使い方
 - リンクと画像の埋め込み方、フォーム要素の使い方
 
 ## 動作確認
